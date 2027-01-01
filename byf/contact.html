@@ -371,7 +371,8 @@ footer{background:var(--bar);color:var(--bar-text);border-top:3px solid var(--li
   .band-track span{font-size:15px;padding:0 12px}
   .band{padding:11px 0}
   .band-1{margin-bottom:24px}
-  .wa-mini span{display:none}
+  .wa-mini > span:not(.wa-ico){display:none}
+  .wa-mini .wa-ico{display:inline-flex}
   .wa-mini{width:44px;padding:0;justify-content:center}
   .site-head .wrap{height:64px;gap:8px}
   :root{--head-h:67px}
